@@ -21,19 +21,27 @@ jobs:
         run: |
           python3 - <<'EOF'
           import json, re, urllib.request
-          try:
-              req = urllib.request.Request(
-                  "https://zenquotes.io/api/random",
-                  headers={"User-Agent": "readme-quote-updater"},
-              )
-              data = json.load(urllib.request.urlopen(req, timeout=15))[0]
-              quote, author = data["q"].strip(), data["a"].strip()
-          except Exception as e:
-              print(f"Quote fetch failed ({e}); keeping the current quote.")
-              raise SystemExit(0)
-          # ZenQuotes returns a placeholder quote attributed to itself when rate-limited
-          if not quote or author.lower() == "zenquotes.io":
-              print("No usable quote returned; keeping the current quote.")
+          # Sources tried in order; each maps its JSON response to (quote, author)
+          sources = [
+              ("https://zenquotes.io/api/random", lambda d: (d[0]["q"], d[0]["a"])),
+              ("https://dummyjson.com/quotes/random", lambda d: (d["quote"], d["author"])),
+          ]
+          quote = author = None
+          for url, parse in sources:
+              try:
+                  req = urllib.request.Request(url, headers={"User-Agent": "readme-quote-updater"})
+                  q, a = parse(json.load(urllib.request.urlopen(req, timeout=10)))
+                  q, a = q.strip(), a.strip()
+                  # ZenQuotes returns a placeholder attributed to itself when rate-limited
+                  if q and a and a.lower() != "zenquotes.io":
+                      quote, author = q, a
+                      print(f"Got quote from {url}")
+                      break
+                  print(f"{url} returned no usable quote")
+              except Exception as e:
+                  print(f"{url} failed: {e}")
+          if not quote:
+              print("All quote sources failed; keeping the current quote.")
               raise SystemExit(0)
           block = f'<!--QUOTE:START-->\n> "{quote}"\n>\n> — **{author}**\n<!--QUOTE:END-->'
           with open("README.md", encoding="utf-8") as f:
