@@ -17,6 +17,32 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.CONTRIBUTION_CHART }}
           USERNAME: ${{ github.repository_owner }}
+      - name: Update quote of the day
+        run: |
+          python3 - <<'EOF'
+          import json, re, urllib.request
+          try:
+              req = urllib.request.Request(
+                  "https://zenquotes.io/api/random",
+                  headers={"User-Agent": "readme-quote-updater"},
+              )
+              data = json.load(urllib.request.urlopen(req, timeout=15))[0]
+              quote, author = data["q"].strip(), data["a"].strip()
+          except Exception as e:
+              print(f"Quote fetch failed ({e}); keeping the current quote.")
+              raise SystemExit(0)
+          # ZenQuotes returns a placeholder quote attributed to itself when rate-limited
+          if not quote or author.lower() == "zenquotes.io":
+              print("No usable quote returned; keeping the current quote.")
+              raise SystemExit(0)
+          block = f'<!--QUOTE:START-->\n> "{quote}"\n>\n> — **{author}**\n<!--QUOTE:END-->'
+          with open("README.md", encoding="utf-8") as f:
+              readme = f.read()
+          new = re.sub(r"<!--QUOTE:START-->.*?<!--QUOTE:END-->", lambda _: block, readme, flags=re.S)
+          with open("README.md", "w", encoding="utf-8") as f:
+              f.write(new)
+          print(f"Quote updated: {quote} — {author}")
+          EOF
       - name: Commit & Push
         run: |
           git config user.name github-actions

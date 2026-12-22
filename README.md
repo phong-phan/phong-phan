@@ -13,6 +13,14 @@ Linux sysadmin and Infrastructure as Code engineer. I automate and harden RHEL-b
 ![Skills](https://skillicons.dev/icons?i=linux,redhat,ubuntu,ansible,bash,vim,git,github,githubactions,gitlab,docker,kubernetes,grafana)
 <img src="assets/infra-icons.svg" alt="Checkmk, HAProxy, Podman, K3s" title="Checkmk, HAProxy, Podman, K3s">
 
+### `$ fortune` 💬
+
+<!--QUOTE:START-->
+> "The best way to get started is to quit talking and begin doing."
+>
+> — **Walt Disney**
+<!--QUOTE:END-->
+
 ### `$ ping phong` 📡
 
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:phantanphong98@gmail.com)
