@@ -16,9 +16,9 @@ Linux sysadmin and Infrastructure as Code engineer. I automate and harden RHEL-b
 ### `$ fortune` 💬
 
 <!--QUOTE:START-->
-> "The best way to get started is to quit talking and begin doing."
+> "FEAR has two meanings: 'Forget Everything And Run' or 'Face Everything And Rise.' The choice is yours."
 >
-> — **Walt Disney**
+> — **Zig Ziglar**
 <!--QUOTE:END-->
 
 ### `$ ping phong` 📡
