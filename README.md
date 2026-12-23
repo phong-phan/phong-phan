@@ -16,9 +16,9 @@ Linux sysadmin and Infrastructure as Code engineer. I automate and harden RHEL-b
 ### `$ fortune` 💬
 
 <!--QUOTE:START-->
-> "FEAR has two meanings: 'Forget Everything And Run' or 'Face Everything And Rise.' The choice is yours."
+> "It will never rain roses: when we want to have more roses, we must plant more roses."
 >
-> — **Zig Ziglar**
+> — **George Eliot**
 <!--QUOTE:END-->
 
 ### `$ ping phong` 📡
