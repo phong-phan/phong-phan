@@ -16,9 +16,9 @@ Linux sysadmin and Infrastructure as Code engineer. I automate and harden RHEL-b
 ### `$ fortune` 💬
 
 <!--QUOTE:START-->
-> "It will never rain roses: when we want to have more roses, we must plant more roses."
+> "If we are not able to smile, then the world will not have peace."
 >
-> — **George Eliot**
+> — **Thich Nhat Hanh**
 <!--QUOTE:END-->
 
 ### `$ ping phong` 📡
