@@ -16,9 +16,9 @@ Linux sysadmin and Infrastructure as Code engineer. I automate and harden RHEL-b
 ### `$ fortune` 💬
 
 <!--QUOTE:START-->
-> "If we are not able to smile, then the world will not have peace."
+> "Even when a friend does something you do not like, he continues to be your friend."
 >
-> — **Thich Nhat Hanh**
+> — **Genghis Khan**
 <!--QUOTE:END-->
 
 ### `$ ping phong` 📡
