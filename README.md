@@ -16,9 +16,9 @@ Linux sysadmin and Infrastructure as Code engineer. I automate and harden RHEL-b
 ### `$ fortune` 💬
 
 <!--QUOTE:START-->
-> "Even when a friend does something you do not like, he continues to be your friend."
+> "Happiness is pretty simple: someone to love, something to do, something to look forward to."
 >
-> — **Genghis Khan**
+> — **Rita Mae Brown**
 <!--QUOTE:END-->
 
 ### `$ ping phong` 📡
