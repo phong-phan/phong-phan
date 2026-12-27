@@ -16,9 +16,9 @@ Linux sysadmin and Infrastructure as Code engineer. I automate and harden RHEL-b
 ### `$ fortune` 💬
 
 <!--QUOTE:START-->
-> "Happiness is pretty simple: someone to love, something to do, something to look forward to."
+> "Go and do the things you can't. That is how you get to do them."
 >
-> — **Rita Mae Brown**
+> — **Pablo Picasso**
 <!--QUOTE:END-->
 
 ### `$ ping phong` 📡
