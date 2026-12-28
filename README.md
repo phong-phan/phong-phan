@@ -16,9 +16,9 @@ Linux sysadmin and Infrastructure as Code engineer. I automate and harden RHEL-b
 ### `$ fortune` 💬
 
 <!--QUOTE:START-->
-> "Go and do the things you can't. That is how you get to do them."
+> "Remember, hope is a good thing, maybe the best of things."
 >
-> — **Pablo Picasso**
+> — **Stephen King**
 <!--QUOTE:END-->
 
 ### `$ ping phong` 📡
