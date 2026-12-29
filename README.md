@@ -16,9 +16,9 @@ Linux sysadmin and Infrastructure as Code engineer. I automate and harden RHEL-b
 ### `$ fortune` 💬
 
 <!--QUOTE:START-->
-> "Remember, hope is a good thing, maybe the best of things."
+> "Life comes at us in waves. We can't predict or control those waves, but we can learn to surf."
 >
-> — **Stephen King**
+> — **Dan Millman**
 <!--QUOTE:END-->
 
 ### `$ ping phong` 📡
