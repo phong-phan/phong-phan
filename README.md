@@ -16,9 +16,9 @@ Linux sysadmin and Infrastructure as Code engineer. I automate and harden RHEL-b
 ### `$ fortune` 💬
 
 <!--QUOTE:START-->
-> "Life comes at us in waves. We can't predict or control those waves, but we can learn to surf."
+> "He is not a lover who does not love forever."
 >
-> — **Dan Millman**
+> — **Euripides**
 <!--QUOTE:END-->
 
 ### `$ ping phong` 📡
