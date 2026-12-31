@@ -16,9 +16,9 @@ Linux sysadmin and Infrastructure as Code engineer. I automate and harden RHEL-b
 ### `$ fortune` 💬
 
 <!--QUOTE:START-->
-> "He is not a lover who does not love forever."
+> "Wherever you are, it's the place you need to be."
 >
-> — **Euripides**
+> — **Maxime Lagace**
 <!--QUOTE:END-->
 
 ### `$ ping phong` 📡
