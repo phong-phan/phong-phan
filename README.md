@@ -16,9 +16,9 @@ Linux sysadmin and Infrastructure as Code engineer. I automate and harden RHEL-b
 ### `$ fortune` 💬
 
 <!--QUOTE:START-->
-> "Wherever you are, it's the place you need to be."
+> "Every day is an opportunity to a make a new happy ending."
 >
-> — **Maxime Lagace**
+> — **Jonathan Swift**
 <!--QUOTE:END-->
 
 ### `$ ping phong` 📡
