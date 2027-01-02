@@ -16,9 +16,9 @@ Linux sysadmin and Infrastructure as Code engineer. I automate and harden RHEL-b
 ### `$ fortune` 💬
 
 <!--QUOTE:START-->
-> "Every day is an opportunity to a make a new happy ending."
+> "He who leaves the game wins it."
 >
-> — **Jonathan Swift**
+> — **Nicolas Chamfort**
 <!--QUOTE:END-->
 
 ### `$ ping phong` 📡
